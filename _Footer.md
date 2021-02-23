@@ -1,1 +1,0 @@
-![Image of a dog]()
