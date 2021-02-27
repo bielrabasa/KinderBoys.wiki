@@ -12,7 +12,7 @@ Robotron: 2084 (also referred to as Robotron) is a multidirectional shooter deve
 
 ![](https://xtremeretro.com/wp-content/uploads/2018/02/Robotron-2084-Williams-Electronics-Vid-Kidz-1982-Arcade-Coin-Op-Action-Shooter-Xtreme-Retro-1.png)
 
-## total carnage:
+## Total Carnage:
 Total Carnage is a multidirectional shooter arcade video game originally developed and published by Midway in North America on January 1992. Set in the fictional country of Kookistan during 1999, players assume the role of Captain Carnage and Major Mayhem from the Doomsday Squad in a last-ditch effort to overthrow dictator General Akhboob and his army of mutants from conquering the world, while also rescuing POWs held by his military force.
 ![](http://2.bp.blogspot.com/_-lKiQNdfEZo/TUMFQt7yFoI/AAAAAAAABbA/P-U96boWVhM/s1600/totalc01.png)
 
