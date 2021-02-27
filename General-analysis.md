@@ -18,7 +18,15 @@ Total Carnage is a multidirectional shooter arcade video game originally develop
 
 ![](http://2.bp.blogspot.com/_-lKiQNdfEZo/TUMFQt7yFoI/AAAAAAAABbA/P-U96boWVhM/s1600/totalc01.png)
 
-# Apocalypse:
+## Apocalypse:
 Apocalypse is a third-person shooter video game.A brilliant evil scientist named "The Reverend" has created a powerful theocracy based on the idea of a rapidly approaching apocalypse. He uses his expertise to create four powerful "Horsemen of the Apocalypse", War, Plague, Beast and Death, in order to ensure this comes to pass. His former colleague, Trey Kincaid (voiced by Bruce Willis), is the only man with the know-how to stop the Reverend, but is locked up in jail and must escape in order to save the world.
 
 ![](https://www.gbhbl.com/wp-content/uploads/2018/08/Apocalypse-Pic-1.jpg)
+
+
+#Main creators of the games:
+
+###Brian Schmidt
+Brian Schmidt is an American composer, sound designer, and sound programmer. He mostly composed for pinball and arcade games. He started in 1987 at Williams as a sound designer and programmer for arcade and pinball games. At the same time, he was also working at Midway. His first arcade game soundtrack was for NARC. In 1989, Schmidt left Williams to make his own company (Schmidt Entertainment Technologies). At the same time, he was working as a consultant for QSound Labs. As a programmer, Schmidt has developed at least one audio driver for games. Schmidt is also known for creating the BSMT2000 which was a very innovative audio device used in many pinball and arcade machines, allowing for the use of digitized speech and instruments. From 1999 to 2008, he worked at Microsoft and created most of the audio architecture to the Xbox and Xbox 360 game consoles. In 2008, he opened up his own studios. Ever since April 2009, he has been working at SoundCon as an executive director, also working at his studio. Schmidt is also a part of G.A.N.G. (Game Audio Network Guild). 
+
+![](http://www.vgmpf.com/Wiki/images/thumb/7/79/Brianschmidt1.jpg/250px-Brianschmidt1.jpg)
