@@ -1,4 +1,4 @@
-##General analysis:
+## General analysis:
 
 Genre:Shoot‘em up, Roguelite.
 Similar Games:
