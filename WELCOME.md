@@ -6,4 +6,4 @@ In game you're in a dystopia where the main entertainment is a TV show called Sm
 
 
 
-![](https://www.retroplace.com/pics/snes/packshots/47113--super-smash-t-v.png)![](https://www.retroplace.com/pics/snes/ingames/47113--super-smash-t-v.png)
+![](https://www.retroplace.com/pics/snes/packshots/47113--super-smash-t-v.png)![](https://www.retroplace.com/pics/snes/titles/47113--super-smash-t-v.png)
