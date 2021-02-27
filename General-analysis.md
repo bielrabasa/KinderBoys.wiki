@@ -45,5 +45,8 @@ Mark Turmell is a game developer who worked at Midway for 17 years before moving
 # Date of release
 
 ### United States
-February 1992
- 
+February, 1992
+### Japan
+Friday, March 27, 1992
+### Europe
+Thursday, February 18, 1993
