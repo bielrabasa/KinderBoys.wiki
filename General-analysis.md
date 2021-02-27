@@ -35,3 +35,8 @@ Brian Schmidt is an American composer, sound designer, and sound programmer. He 
 Eugene Peyton Jarvis is an American game designer and programmer, known for producing pinball machines for Atari and video games for Williams Electronics. Most notable amongst his works are the seminal arcade video games Defender and Robotron: 2084 in the early 1980s, and the Cruis'n series of driving games for Midway Games in the 1990s. He co-founded Vid Kidz in the early 1980s and currently leads his own development studio, Raw Thrills Inc. In 2008 Eugene Jarvis was named the first Game Designer in Residence by DePaul University's Game Development program. His family owns the Jarvis Wines company in Napa, CA.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Eugene_Jarvis_at_CA_Extreme_2016.jpg/220px-Eugene_Jarvis_at_CA_Extreme_2016.jpg)
+
+### Mark Turmell
+Mark Turmell is a game developer who worked at Midway for 17 years before moving to EA and, before too long, Zynga. Turmell's career in games stretches all the way back to the beginning of the industry. He programmed his first game, Sneakers, on an Apple II computer in 1980. He went on to program game cartridges for the Atari 2600, including Fast Eddie and Turmoil.
+
+![](https://giantbomb1.cbsistatic.com/uploads/scale_small/0/30/11345-turmell.jpg)
