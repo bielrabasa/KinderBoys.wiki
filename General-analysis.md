@@ -1,4 +1,4 @@
-## Genre
+# Genre
 Shoot‘em up, Roguelite.
 # Similar Games:
 
