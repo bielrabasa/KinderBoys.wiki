@@ -1,5 +1,5 @@
 # Genre
-Shoot‘em up, Roguelite.
+Shoot‘em up, Roguelite, Shooter, Top-Down.
 # Similar Games:
 
 ## Narc
