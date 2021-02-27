@@ -40,3 +40,10 @@ Eugene Peyton Jarvis is an American game designer and programmer, known for prod
 Mark Turmell is a game developer who worked at Midway for 17 years before moving to EA and, before too long, Zynga. Turmell's career in games stretches all the way back to the beginning of the industry. He programmed his first game, Sneakers, on an Apple II computer in 1980. He went on to program game cartridges for the Atari 2600, including Fast Eddie and Turmoil.
 
 ![](https://giantbomb1.cbsistatic.com/uploads/scale_small/0/30/11345-turmell.jpg)
+
+
+# Date of release
+
+### United States
+February 1992
+ 
