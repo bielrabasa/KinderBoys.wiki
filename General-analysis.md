@@ -9,6 +9,7 @@ Narc is a 1988 run and gun arcade game designed by Eugene Jarvis for Williams El
 
 ## Robotron: 2084 :
 Robotron: 2084 (also referred to as Robotron) is a multidirectional shooter developed by Eugene Jarvis and Larry DeMar of Vid Kidz and released in arcades in Williams Electronics in 1982. The game is set in the year 2084 in a fictional world where robots have turned against humans in a cybernetic revolt. The aim is to defeat endless waves of robots, rescue surviving humans, and earn as many points as possible.
+
 ![](https://xtremeretro.com/wp-content/uploads/2018/02/Robotron-2084-Williams-Electronics-Vid-Kidz-1982-Arcade-Coin-Op-Action-Shooter-Xtreme-Retro-1.png)
 
 ## total carnage:
