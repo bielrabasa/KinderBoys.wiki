@@ -3,7 +3,7 @@ Shoot‘em up, Roguelite.
 # Similar Games:
 
 ## Narc
-Narc is a 1988 run and gun arcade game designed by Eugene Jarvis for Williams Electronics and programmed by George Petro.[1] It was one of the first ultra-violent video games and a frequent target of parental criticism of the video game industry. The object is to arrest and kill drug offenders, confiscate their money and drugs, and defeat "Mr. Big". It was the first game in the newly restarted Williams Electronics coin-op division, after being acquired by Midway.
+Narc is a 1988 run and gun arcade game designed by Eugene Jarvis for Williams Electronics and programmed by George Petro. It was one of the first ultra-violent video games and a frequent target of parental criticism of the video game industry. The object is to arrest and kill drug offenders, confiscate their money and drugs, and defeat "Mr. Big". It was the first game in the newly restarted Williams Electronics coin-op division, after being acquired by Midway.
 
 ![](https://i.ytimg.com/vi/QTgyjEgnxo0/hqdefault.jpg)
 
