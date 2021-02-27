@@ -6,4 +6,4 @@ In game you're in a dystopia where the main entertainment is a TV show called Sm
 
 
 
-![](https://github.com/bielrabasa/KinderBoys/blob/main/kinderBlanc.jpg)
+![](https://www.retroplace.com/pics/snes/packshots/47113--super-smash-t-v.png)
