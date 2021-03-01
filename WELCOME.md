@@ -17,5 +17,7 @@ In game you're in a dystopia where the main entertainment is a TV show called Sm
 * [Pau Olmos Serrano](https://github.com/PauOlmos)
 
 # INDEX
-
+1. [General Analysis](https://github.com/bielrabasa/KinderBoys/wiki/General-analysis)
+2. [Design](https://github.com/bielrabasa/KinderBoys/wiki/Design)
+3. [Audio](https://github.com/bielrabasa/KinderBoys/wiki/Audio)
 
