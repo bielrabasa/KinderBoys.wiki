@@ -11,6 +11,7 @@ In game you're in a dystopia where the main entertainment is a TV show called Sm
 
 # Involved Students
 * Biel Rebasa Galans
+>Hola
 * Roger Salas Bernadó
 * Gerard Josep Ramon Catasus
 * Adrián Martín Murillo
