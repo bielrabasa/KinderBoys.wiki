@@ -7,3 +7,11 @@ In game you're in a dystopia where the main entertainment is a TV show called Sm
 
 
 ![](https://www.retroplace.com/pics/snes/packshots/47113--super-smash-t-v.png)
+
+
+# Involved Students
+* Biel Rebasa Galans
+* Roger Salas Bernadó
+* Gerard Josep Ramon Catasus
+* Adrián Martín Murillo
+* Pau Olmos Serrano
