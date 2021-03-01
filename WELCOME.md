@@ -20,3 +20,11 @@ In game you're in a dystopia where the main entertainment is a TV show called Sm
 [Github of Adrián](https://github.com/Astrorey776)
 * Pau Olmos Serrano
 [Github of Pau](https://github.com/PauOlmos)
+
+# Involved Students
+*[Biel Rebasa Galans](https://github.com/bielrabasa)
+*[Roger Salas Bernadó](https://github.com/Draquian)
+*[Gerard Josep Ramon Catasus](https://github.com/kramtron)
+*[Adrián Martín Murillo](https://github.com/Astrorey776)
+*[Pau Olmos Serrano](https://github.com/PauOlmos)
+
