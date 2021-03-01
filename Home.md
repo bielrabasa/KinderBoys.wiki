@@ -1,2 +1,1 @@
-Welcome to the KinderBoys wiki!
-ghj
+ññ
