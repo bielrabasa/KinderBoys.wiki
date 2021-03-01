@@ -10,21 +10,12 @@ In game you're in a dystopia where the main entertainment is a TV show called Sm
 
 
 # Involved Students
-* Biel Rebasa Galans
-[Github of Biel](https://github.com/bielrabasa)
-* Roger Salas Bernadó
-[Github of Roger](https://github.com/Draquian)
-* Gerard Josep Ramon Catasus
-[Github of Gerard](https://github.com/kramtron)
-* Adrián Martín Murillo
-[Github of Adrián](https://github.com/Astrorey776)
-* Pau Olmos Serrano
-[Github of Pau](https://github.com/PauOlmos)
-
-# Involved Students
 * [Biel Rabasa Galan](https://github.com/bielrabasa)
 * [Roger Salas Bernadó](https://github.com/Draquian)
 * [Gerard Josep Ramon Catasus](https://github.com/kramtron)
 * [Adrián Martín Murillo](https://github.com/Astrorey776)
 * [Pau Olmos Serrano](https://github.com/PauOlmos)
+
+# INDEX
+
 
