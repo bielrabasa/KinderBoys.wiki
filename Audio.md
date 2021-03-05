@@ -20,3 +20,7 @@
 ## [Win Game Song](https://www.youtube.com/watch?v=SAPDsshVSIQ&list=PL68F13BAB679E1D04&index=5&ab_channel=SNESMD16-OST)
 
 ![](https://github.com/bielrabasa/KinderBoys/blob/main/b300d0cb88e68910d642f9d0f5cb9ea4.png)
+
+## [High Score Entry Song](https://www.youtube.com/watch?v=HNkbtme4rVA&list=PL68F13BAB679E1D04&index=6&ab_channel=SNESMD16-OST)
+
+![](https://github.com/bielrabasa/KinderBoys/blob/main/8d932daf7b13b44e369377b3aa89fbf6.png)
