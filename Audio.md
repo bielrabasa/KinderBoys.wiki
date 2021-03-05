@@ -4,3 +4,5 @@
 ![](https://github.com/bielrabasa/KinderBoys/blob/main/64030bf22fc3ce21fb1e3b8e9581b4e6.png)
 ![](https://github.com/bielrabasa/KinderBoys/blob/main/b15a727e856dddf8385ba32ee7cde2c9.png)
 
+[Circuit 1 Song](https://www.youtube.com/watch?v=fSD4vaOPxpg&list=PL68F13BAB679E1D04&index=2&ab_channel=SNESMD16-OST)
+
