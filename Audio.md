@@ -8,7 +8,7 @@
 
 ![](https://github.com/bielrabasa/KinderBoys/blob/main/55c873724338cd9a9da46e43c8952e47.png)
 
-[Circuit 2 Song](https://github.com/bielrabasa/KinderBoys/blob/main/cf4755862dd3f5b7cf6e5c9732ac426f.png)
+[Circuit 2 Song](https://www.youtube.com/watch?v=qYGCYiFs2UU&list=PL68F13BAB679E1D04&index=3&ab_channel=SNESMD16-OST)
 
-![](https://www.youtube.com/watch?v=qYGCYiFs2UU&list=PL68F13BAB679E1D04&index=3&ab_channel=SNESMD16-OST)
+![](https://github.com/bielrabasa/KinderBoys/blob/main/cf4755862dd3f5b7cf6e5c9732ac426f.png)
 
