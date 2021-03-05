@@ -5,6 +5,11 @@
 ## 2
 
 ## Sprites & Spritesheets
+### Font
+
+### Maps
+![]()
+![]()
 
 ### Pop-Ups
 ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Pop_up1.png)
