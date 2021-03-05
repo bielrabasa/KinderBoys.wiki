@@ -6,13 +6,13 @@
 
 ## Sprites & Spritesheets
 
-# Pop-Ups
+### Pop-Ups
 
-# Entity Animations
+### Entity Animations
 
-# Entities
+### Entities
 
-# Backgrounds
+### Backgrounds
 ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Back_ground_1.png)
 ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Back_ground_2.png)
 ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Back_ground_3.png)
