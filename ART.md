@@ -1,8 +1,8 @@
 # ART
 
-##1
+## 1
 
-##2
+## 2
 
-##Sprites & Spritesheets
+## Sprites & Spritesheets
 ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Back_ground_1.png)
