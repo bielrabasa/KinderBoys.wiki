@@ -12,3 +12,11 @@
 
 ![](https://github.com/bielrabasa/KinderBoys/blob/main/cf4755862dd3f5b7cf6e5c9732ac426f.png)
 
+## [Circuit 3 Song](https://www.youtube.com/watch?v=3ugijn9Kyxo&list=PL68F13BAB679E1D04&index=4&ab_channel=SNESMD16-OST)
+
+![](https://github.com/bielrabasa/KinderBoys/blob/main/015b078815162f0ba1cbd7d1bf30ef54.png)
+![](https://github.com/bielrabasa/KinderBoys/blob/main/ce43ff7a8f409269b3897b5e6f5a9ac7.png)
+
+## [Win Game Song](https://www.youtube.com/watch?v=SAPDsshVSIQ&list=PL68F13BAB679E1D04&index=5&ab_channel=SNESMD16-OST)
+
+![](https://github.com/bielrabasa/KinderBoys/blob/main/b300d0cb88e68910d642f9d0f5cb9ea4.png)
