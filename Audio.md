@@ -32,6 +32,9 @@
 |[Title animation 2 and first message](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Title%20animation%202%20and%20first%20message.wav)|
 |[Title animation](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Title%20animation.wav)|
 |[grenade launcher shot](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/grenade%20launcher%20shot.wav)|
+
+| Voices |
+| --- |
 |[]()|
 |[]()|
 |[]()|
