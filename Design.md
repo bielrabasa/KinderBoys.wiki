@@ -77,10 +77,10 @@ Moves:
 * D     Move Right
 	
 Shoot:		
-Up Arrow	----	Shoot Up
-Left Arrow	----	Shoot Left
-Down Arrow	----	Shoot Down
-Right Arrow	----	Shoot Right
+>> Up Arrow	----	Shoot Up
+> Left Arrow	----	Shoot Left
+< Down Arrow	----	Shoot Down
+<< Right Arrow	----	Shoot Right
 
 
 Select:		Intro
