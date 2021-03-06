@@ -35,14 +35,14 @@
 
 | Voices |
 | --- |
-|[]()|
-|[]()|
-|[]()|
-|[]()|
-|[]()|
-|[]()|
-|[]()|
-|[]()|
+|[AAARRGH!!!](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20AAARRGH!!!.wav)|
+|[Big Money](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Big%20Money.wav)|
+|[Big prizes!](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Big%20prizes!.wav)|
+|[Bingo!](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Bingo!.wav)|
+|[Cheer 1](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Cheer%201.wav)|
+|Cheer 3[](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Cheer%203.wav)|
+|[Contestant 1](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Contestant%201.wav)|
+|[Contestant 2](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Contestant%202.wav)|
 |[]()|
 |[]()|
 |[]()|
