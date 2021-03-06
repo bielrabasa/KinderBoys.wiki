@@ -77,15 +77,15 @@ Moves:
 * D - Move Right
 	
 Shoot:		
-Up Arrow	----	Shoot Up
-Left Arrow	----	Shoot Left
-Down Arrow	----	Shoot Down
-Right Arrow	----	Shoot Right
+* Up Arrow - Shoot Up
+* Left Arrow - Shoot Left
+* Down Arrow - Shoot Down
+* Right Arrow - Shoot Right
 
 
-Select:		Intro
+Select: Intro
 	
-Start:		Space
+Start: Space
 
 For this version of the game, we adapted the SNES controls to own version, the player can move with the typical 4 keys: W A S D. The player can shoot using the 4 keys arrow. The button Select we use the intro, and the last button is the Start and for this we just used the key Space because it has a comfortable key that you can use in game to pause this. 
 In the version of SNES, the controller has 2 more buttons, but they were not binded to any action, for this reason we don’t put any key for these controls.
