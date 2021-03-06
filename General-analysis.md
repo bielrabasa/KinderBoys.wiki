@@ -27,14 +27,14 @@ Apocalypse is a third-person shooter video game.A brilliant evil scientist named
 ## Hardware used:
 The game Super Smash TV is a port of Smash TV for SNES and some other consoles. For this version of the game, the player needs 4 main pieces: a TV, Super NES, Super NES controller & the game cartridge.
 
-Main CPU:  Ricoh 5A22 1.79, 2.68 MHz, o 3.58 MHz (NTSC), 1,77 MHz, 2,66 MHz o 3,55 MHz (PAL).
-Ram: 128KB
-Sound CPU: Sony SPC700, 8 bits.”1.024” MHz.
-Audio Ram: 512 Kb
-Video resolution: 256x224, 512x224
-Pixel depht: 2, 4, 7 or 8 bpp indexed, 8 or 11 bpp direct.
-Sprites: 128, 32 max oper line
-Total colors: 32768(15-bit)
+* Main CPU:  Ricoh 5A22 1.79, 2.68 MHz, o 3.58 MHz (NTSC), 1,77 MHz, 2,66 MHz o 3,55 MHz (PAL).
+* Ram: 128KB
+* Sound CPU: Sony SPC700, 8 bits.”1.024” MHz.
+* Audio Ram: 512 Kb
+* Video resolution: 256x224, 512x224
+* Pixel depht: 2, 4, 7 or 8 bpp indexed, 8 or 11 bpp direct.
+* Sprites: 128, 32 max oper line
+* Total colors: 32768(15-bit)
 
 
 # Main creators of the games
