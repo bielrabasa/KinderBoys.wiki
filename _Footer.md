@@ -26,7 +26,14 @@ At the end of the level, and after defeating the corresponding boss, the charact
 
 When the player loses all lives, a message with the availabe credits will appear on the screen with a countdown for the user to decide. If the player decides to continue, 1 credit will be subtracted from the total number of lives as he/she had at the beginning. If the player has no credits availabe, a screen will appear indicating the end of the game.
 
+Once all lives and credits have been used up, the record table for that platform will be displayed showing the top 10 players who achieved the 10 best scores on that console.
+
 #Level / Game Completed
+
+# HUD Analysis
+
+The HUD is not very complicated but at the same time it is rare to see how well it is integrated with the background, it really makes a good point because is prettier to see it that way and not just a square with your punctuation inside.
+The punctuation it is right next to the number of lives remaining and above the simplified version of the face of the corresponding character. And it is well integrated because it seems to be there specifically for the viewers of that game to see how much the players can entertain them as the prologue explains.
 
 
 
