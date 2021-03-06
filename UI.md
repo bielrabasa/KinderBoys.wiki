@@ -3,18 +3,30 @@
 # Intro
 When the game is initialized, a screen is showed on the monitor or arcade with the name and logo from the company producer, the publication year and a shor paragraph with copyright laws.
 
+![](https://camo.githubusercontent.com/dac4b5ef0fb90c8e70b0d89abae41e05f43aa039019c874684455843a7224828/68747470733a2f2f692e706f7374696d672e63632f31586b51325a32482f696e74726f2d312e706e67)
 
 Some seconds later, two logos appear in two different screens, which are the ones from the developer companies which worked to create the game. Both logos have a little animation.
 
+![](https://camo.githubusercontent.com/eb7f1eb960eeeeda4a94a4bc8a6f5546a55f40bdfe1fc62ba4c7c96a58ebf125/68747470733a2f2f692e706f7374696d672e63632f7854566a367651532f696e74726f2d322d312e706e67)
+![](https://camo.githubusercontent.com/d9057894ccf29c893ede48c4df68b95ed3ec3efbd54d8fcfad5587f2c916eb79/68747470733a2f2f692e706f7374696d672e63632f34336b3164466b532f696e74726f2d332d312e706e67)
+
 After these screens, one more is shown,  in which the characters and concept art is the main part of the screen, with the logo of "Super Smash TV" in front of both of the fighters.
+
+![](https://camo.githubusercontent.com/a2069f57e37acc82a6858ae1a2ac9d324a7e86102bae026ecce4742361340416/68747470733a2f2f692e706f7374696d672e63632f3768323131707a372f696e74726f2d342e706e67)
 
 The next part consists in some paragraphs that tells a bit of story and lore of the game to help immersing the player or players.
 
+![](https://camo.githubusercontent.com/da2311de24de972a1faadda59618374d87dd8dd33828b173232d57e95821d0ba/68747470733a2f2f692e706f7374696d672e63632f4a6e634d796836422f696e74726f2d352e706e67)
+
 Finally, right before the first menu appears, the high scores are shown to incite the player beat them and make him/her play more time.
+
+![](https://camo.githubusercontent.com/b94536ed64e941569f22a5d55a3c7cc5f4ad37cb9467d09b208c38d1d3ae85d4/68747470733a2f2f692e706f7374696d672e63632f36715777434e67622f696e74726f2d362e706e67)
 
 # Main menu
 
 The next screen we can see is the main menu. Int this menu we can see that the user has three options to choose from, and depending on the option he chooses he will be able to play in one way or another.The player can choose whether he wants to play alone (One player) or with another player (Two players). The next option that we can choose is the difficulty of the game in "SKILL", which we can choose if it is "Eady", "Normal" or "Hard". 
+
+![](https://camo.githubusercontent.com/7abb819f610b4367e07b4de8fa323f82cc6cd26f607831293875619081a35dd6/68747470733a2f2f692e706f7374696d672e63632f79786b514d515a592f4d61696e2d6d656e752e706e67)
 
 # In Game
 
