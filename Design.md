@@ -71,10 +71,10 @@ The player has some mechanics. The most 2 important mechanics are the movement a
 # Controls
 	
 Moves:		
-W	--> Move Up
-A		----	Move Left
-S		----	Move Down
-D		----	Move Right
+* W     Move Up
+* A     Move Left
+* S     Move Down
+* D     Move Right
 	
 Shoot:		
 Up Arrow	----	Shoot Up
