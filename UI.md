@@ -47,16 +47,24 @@ At the end of the level, and after defeating the corresponding boss, the charact
 When the player loses all lives, a message with the availabe credits will appear on the screen with a countdown for the user to decide. If the player decides to continue, 1 credit will be subtracted from the total number of lives as he/she had at the beginning. If the player has no credits availabe, a screen will appear indicating the end of the game.
 ![]
 (https://camo.githubusercontent.com/fa959453576860c69f69014f38d20881080a1474a7616be0907d562d698c806a/68747470733a2f2f692e706f7374696d672e63632f4d5a6d334c4266512f47616d652d6f7665722e706e67)
+![](https://camo.githubusercontent.com/20bc514ee9a4a320d4c8ff155266b838a1041068ec5bf0c7af722263f5667f0f/68747470733a2f2f692e706f7374696d672e63632f705831434e4a57702f47616d652d6f766572322e706e67)
 
 Once all lives and credits have been used up, the record table for that platform will be displayed showing the top 10 players who achieved the 10 best scores on that console.
+![](https://camo.githubusercontent.com/b94536ed64e941569f22a5d55a3c7cc5f4ad37cb9467d09b208c38d1d3ae85d4/68747470733a2f2f692e706f7374696d672e63632f36715777434e67622f696e74726f2d362e706e67)
 
 # Level or final game
 
 Once you have passed a level, a screen will appear that will tell you how many points you have scored in that level and the power ups you have collected on that floor.
+![](https://camo.githubusercontent.com/a444194512e9e25cd19da74227d329516300721879724f92faecd12ef7f96145/68747470733a2f2f692e706f7374696d672e63632f70644778745336672f46696e616c2d73636f72652e706e67)
 
 As soon as the player beats all the bosses in the game, an animated screen will appear with a text explaining the protagonist's end in the TV quiz show.
+![](https://camo.githubusercontent.com/463d4adc81ad312462035101943ad071c5b98e41713315c433fa8cced70a5c8c/68747470733a2f2f692e706f7374696d672e63632f6b47576b4459544d2f437265646974732e706e67)
 
 Once the credits screen is over, we will see another screen where we can enter our initials in order to register our score and find out if we are among the highest scoring players on the same console.
+![]
+(https://camo.githubusercontent.com/d51d83b09d19ba2cb36bbbae73f5e06df448f2dd3c86adf67513be1fb58143f7/68747470733a2f2f692e706f7374696d672e63632f3750704836705a342f437265646974732d342d312e706e67)
+![](https://camo.githubusercontent.com/25b9aa34ad2fbe5ac243fc3e29b8743f2471bbc1d8b156a063222429271d965c/68747470733a2f2f692e706f7374696d672e63632f72777351505935642f437265646974732d322e706e67)
+![](https://camo.githubusercontent.com/4ac86e2409e2ee6a24ef7072fe55b0ac71badf974a1d6d8139a2734bc293825a/68747470733a2f2f692e706f7374696d672e63632f36356d64793647332f437265646974732d332e706e67)
 
 # HUD Analysis
 
