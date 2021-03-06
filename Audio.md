@@ -1,27 +1,31 @@
 # Sound
-## [Intro Song](https://www.youtube.com/watch?v=j_QaHaQSXqA&list=PL68F13BAB679E1D04&index=1&ab_channel=SNESMD16-OST)
+| Songs | |
+| --- | --- |
+| [Intro Song](https://www.youtube.com/watch?v=j_QaHaQSXqA&list=PL68F13BAB679E1D04&index=1&ab_channel=SNESMD16-OST) | ![](https://github.com/bielrabasa/KinderBoys/blob/main/Images/b15a727e856dddf8385ba32ee7cde2c9.png) |
+| | ![](https://github.com/bielrabasa/KinderBoys/blob/main/Images/64030bf22fc3ce21fb1e3b8e9581b4e6.png)|
+  
 
-![](https://github.com/bielrabasa/KinderBoys/blob/main/b15a727e856dddf8385ba32ee7cde2c9.png)
-![](https://github.com/bielrabasa/KinderBoys/blob/main/64030bf22fc3ce21fb1e3b8e9581b4e6.png)
+![](https://github.com/bielrabasa/KinderBoys/blob/main/Images/b15a727e856dddf8385ba32ee7cde2c9.png)
+![](https://github.com/bielrabasa/KinderBoys/blob/main/Images/64030bf22fc3ce21fb1e3b8e9581b4e6.png)
 
 
 ## [Circuit 1 Song](https://www.youtube.com/watch?v=fSD4vaOPxpg&list=PL68F13BAB679E1D04&index=2&ab_channel=SNESMD16-OST)
 
-![](https://github.com/bielrabasa/KinderBoys/blob/main/55c873724338cd9a9da46e43c8952e47.png)
+![](https://github.com/bielrabasa/KinderBoys/blob/main/Images/55c873724338cd9a9da46e43c8952e47.png)
 
 ## [Circuit 2 Song](https://www.youtube.com/watch?v=qYGCYiFs2UU&list=PL68F13BAB679E1D04&index=3&ab_channel=SNESMD16-OST)
 
-![](https://github.com/bielrabasa/KinderBoys/blob/main/cf4755862dd3f5b7cf6e5c9732ac426f.png)
+![](https://github.com/bielrabasa/KinderBoys/blob/main/Images/cf4755862dd3f5b7cf6e5c9732ac426f.png)
 
 ## [Circuit 3 Song](https://www.youtube.com/watch?v=3ugijn9Kyxo&list=PL68F13BAB679E1D04&index=4&ab_channel=SNESMD16-OST)
 
-![](https://github.com/bielrabasa/KinderBoys/blob/main/015b078815162f0ba1cbd7d1bf30ef54.png)
-![](https://github.com/bielrabasa/KinderBoys/blob/main/ce43ff7a8f409269b3897b5e6f5a9ac7.png)
+![](https://github.com/bielrabasa/KinderBoys/blob/main/Images/015b078815162f0ba1cbd7d1bf30ef54.png)
+![](https://github.com/bielrabasa/KinderBoys/blob/main/Images/ce43ff7a8f409269b3897b5e6f5a9ac7.png)
 
 ## [Win Game Song](https://www.youtube.com/watch?v=SAPDsshVSIQ&list=PL68F13BAB679E1D04&index=5&ab_channel=SNESMD16-OST)
 
-![](https://github.com/bielrabasa/KinderBoys/blob/main/b300d0cb88e68910d642f9d0f5cb9ea4.png)
+![](https://github.com/bielrabasa/KinderBoys/blob/main/Images/b300d0cb88e68910d642f9d0f5cb9ea4.png)
 
 ## [High Score Entry Song](https://www.youtube.com/watch?v=HNkbtme4rVA&list=PL68F13BAB679E1D04&index=6&ab_channel=SNESMD16-OST)
 
-![](https://github.com/bielrabasa/KinderBoys/blob/main/8d932daf7b13b44e369377b3aa89fbf6.png)
+![](https://github.com/bielrabasa/KinderBoys/blob/main/Images/8d932daf7b13b44e369377b3aa89fbf6.png)
