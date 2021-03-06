@@ -28,7 +28,7 @@ When the player loses all lives, a message with the availabe credits will appear
 
 Once all lives and credits have been used up, the record table for that platform will be displayed showing the top 10 players who achieved the 10 best scores on that console.
 
-#Level / Game Completed
+# Level or final game
 
 Once you have passed a level, a screen will appear that will tell you how many points you have scored in that level and the power ups you have collected on that floor.
 
