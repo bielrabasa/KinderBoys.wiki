@@ -40,19 +40,30 @@
 |[Big prizes!](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Big%20prizes!.wav)|
 |[Bingo!](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Bingo!.wav)|
 |[Cheer 1](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Cheer%201.wav)|
-|Cheer 3[(https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Cheer%203.wav)]|
+|[Cheer 3](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Cheer%203.wav)|
 |[Contestant 1](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Contestant%201.wav)|
 |[Contestant 2](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Contestant%202.wav)|
-|[]()|
-|[]()|
-|[]()|
-|[]()|
-|[]()|
-|[]()|
-|[]()|
-|[]()|
-|[]()|
-|[]()|
-|[]()|
-|[]()|
+|[First message cheer](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20First%20message%20cheer.wav)|
+|[Go!](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Go!.wav)|
+|[Good luck!](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Good%20luck!.wav)|
+|[Hahaha..!](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Hahaha..!.wav)|
+|[Hehe..! x6](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Hehe..!%20x6%20-%20copia.wav)|
+|[Hehe..!](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Hehe..!.wav)|
+|[Huhuha..!](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Huhuha..!.wav)|
+|[I buy that for a dollar!](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20I%20buy%20that%20for%20a%20dollar!.wav)|
+|[I love it!](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20I%20love%20it!.wav)|
+|[Let's go!](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Let's%20go!.wav)|
+|[No way!](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20No%20way!.wav)|
+|[OOOAAARRRG!!!](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20OOOAAARRRG!!!.wav)|
+|[Ten seconds!](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Ten%20seconds!.wav)|
+|[Total Carnage!!!](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Total%20Carnage!!!.wav)|
+|[Uggh!](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Uggh!.wav)|
+|[Uggh...](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Uggh...wav)|
+|[Uh...](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Uh....wav)|
+|[Umm...](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Umm...wav)|
+|[Urk...](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Urk....wav)|
+|[Whooh!](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Whooh!.wav)|
+|[Woo!](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20Woo!.wav)|
+|[YEAH!](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20YEAH!.wav)|
+|[You'll need it!](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/Voices/Voice%20-%20You'll%20need%20it!.wav)|
 
