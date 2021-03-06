@@ -31,8 +31,16 @@ The next screen we can see is the main menu. Int this menu we can see that the u
 # In Game
 
 The UI In Game is very simple. The game starts with a presenter on a crowded  tv stage and after the characters come from the sides, they both go to the right of the screen and pass through the doors to the first room with a sign that prints the number of the arena and the position on the map respect the boss.
+
+![](https://camo.githubusercontent.com/28dc1923cfb827f4138ed5f3fba891c90641120a8ca8bdc85282be2b9cca885b/68747470733a2f2f692e706f7374696d672e63632f66796d32573342362f496e2d67616d652e706e67)
+
 There are always a little transaction form arena to arena and in case the player manages to find one of those, it can go to a secret room with tons of loot.
+
+![](https://camo.githubusercontent.com/ffc10acb799338f0207bd767e405eab6865219bcd0663b69cc7677b2f1927266/68747470733a2f2f692e706f7374696d672e63632f44774c76563572672f496e2d67616d652d322e706e67)
+
 At the end of the level, and after defeating the corresponding boss, the characters will return to the very beginnig of the game (the main stage) and return to another room. The animation of the change will be the same as the one we see on the first arena entry, but the background changes.
+
+![](https://camo.githubusercontent.com/28df41d3f64dbbb2d58ace6f03eba25c69501f208d5020122c9cf291b6754ed1/68747470733a2f2f692e706f7374696d672e63632f34784c7253394d352f5365636f6e642d73746167652e706e67)
 
 # Game Over
 
