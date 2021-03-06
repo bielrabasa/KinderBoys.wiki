@@ -10,11 +10,23 @@ After these screens, one more is shown,  in which the characters and concept art
 
 The next part consists in some paragraphs that tells a bit of story and lore of the game to help immersing the player or players.
 
-Finally, right before the first menu appears, the highscores are shown to incite the player beat them and make him/her play more time.
-
-
+Finally, right before the first menu appears, the high scores are shown to incite the player beat them and make him/her play more time.
 
 # Main menu
 
 The next screen we can see is the main menu. Int this menu we can see that the user has three options to choose from, and depending on the option he chooses he will be able to play in one way or another.The player can choose whether he wants to play alone (One player) or with another player (Two players). The next option that we can choose is the difficulty of the game in "SKILL", which we can choose if it is "Eady", "Normal" or "Hard". 
+
+# In Game
+
+The UI In Game is very simple. The game starts with a presenter on a crowded  tv stage and after the characters come from the sides, they both go to the right of the screen and pass through the doors to the first room with a sign that prints the number of the arena and the position on the map respect the boss.
+There are always a little transaction form arena to arena and in case the player manages to find one of those, it can go to a secret room with tons of loot.
+At the end of the level, and after defeating the corresponding boss, the characters will return to the very beginnig of the game (the main stage) and return to another room. The animation of the change will be the same as the one we see on the first arena entry, but the background changes.
+
+# Game Over
+
+When the player loses all lives, a message with the availabe credits will appear on the screen with a countdown for the user to decide. If the player decides to continue, 1 credit will be subtracted from the total number of lives as he/she had at the beginning. If the player has no credits availabe, a screen will appear indicating the end of the game.
+
+#Level / Game Completed
+
+
 
