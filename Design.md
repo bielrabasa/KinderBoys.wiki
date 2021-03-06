@@ -13,3 +13,50 @@ You can find multiple items with different utilities, you can take money, treasu
 In this level the player can find 5 enemies. The 2 enemies more basics are the green and purple NPC, you can find these enemies in all the normal rooms, they run to you trying to hit you with his bat and sometimes they try to dodge your shots (the purple enemies run faster than the green). The mine was a static enemy who only exploded if the player touched him, the second static enemy is the torred who estay in a wall and it goes shooting the player (this enemy can resist some shots). Other enemies are the red fat and the tank, these enemies can resist more than the others, red fat just walk for the room and after a while they explode; the tank moves about freely in the room, and fires volleys of five bullets at a time. They can take multiple shots before they are destroyed.
 
 The player can collect 5 different types of weapons plus the main weapon. The grenade launcher is a weapon of short range, but with much damage. The spreader gives to the player a multi-angle shot, this weapon shoots 3 bullets in cone, it's so useful against multiple enemies. The rockets are the most powerful weapon in the game, destroying any enemy with 1 shot (except the bosses). The grenade Lobber appears in boss rooms only.  It has about the same stopping power as Rockets, but it lobs in the air about 50 to 60 percent of the way across the screen before landing. The orbiting orb is an item who acts as a second gun for you, rotating around the player and shooting like him, It will disappear whenever it is touched by an enemy.
+
+# Gameplay
+
+Player character: 	
+* Player 1
+* Player 2 (optional)
+
+NPC:
+* Green enemies
+* Purple enemies 
+* Fat enemies
+* Turret
+* Tank
+* Presenter
+* Final boss
+
+Room:			
+* A door for each wall
+* A hole in the wall of the final boss room
+* Land mine
+
+Room Objects:	
+* Money
+* Presents
+* Keys
+* Live UP
+* Points
+* Boost
+
+Boost:			
+* Speed boost
+* Force Field
+* Shield
+* Smart Bomb
+* Grenade Launcher
+* Spreader
+* Rockets
+* Grenade Lobber
+* Orbitting Orb
+
+
+Mechanics: 
+
+Each phase of the game has multiple static screens on which the player has to kill all the enemies and collect all the items that they can to clear the room (this enemies appears for each door in the room). When the player cleans the room, they cross the door that takes them to the next room where the player repeats the same mechanic until they arrive at the room of the final boss, where they need to follow a patron to defeat the enemy.
+Player mechanics:
+
+The player has some mechanics. The most 2 important mechanics are the movement and shooting around you to kill the enemies. Another mechanic that we found is that the player needs to take the gifts from the ground and the boost to upgrade your weapon for a short time.
