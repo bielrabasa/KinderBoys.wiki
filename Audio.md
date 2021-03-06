@@ -1,4 +1,4 @@
-# Sound
+# Sounds
 | Songs | |
 | --- | --- |
 | [Intro Song](https://www.youtube.com/watch?v=j_QaHaQSXqA&list=PL68F13BAB679E1D04&index=1&ab_channel=SNESMD16-OST) | ![](https://github.com/bielrabasa/KinderBoys/blob/main/Images/b15a727e856dddf8385ba32ee7cde2c9.png) |
