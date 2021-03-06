@@ -20,5 +20,5 @@
 |[Eye powerUp](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Eye%20powerUp.wav)|
 |[Fat enemy explosion](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Fat%20enemy%20explosion.wav)|
 |[Message explosion and boss explosion](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Message%20explosion%20and%20boss%20explosion.wav)|
-|[]()|
+|[Money](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Money.wav)|
 |[]()|
