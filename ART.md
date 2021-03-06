@@ -5,16 +5,17 @@
 ## 2
 
 ## Sprites & Spritesheets
-### Font
-![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Font.png)
-
-### Maps
-![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Map_Open_UI.png)
-![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Map_Closed_UI.png)
-![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Map_Closed.png)
-![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Map_purple.png)
-![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Map_special.png)
-![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Map_BOSS.png)
+# **_Las descripciones se tienen que poner bien son solo ejemplos_**
+# 
+| Images | Description |
+| --- | --- |
+| ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Font.png) | Font sprite |
+| ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Map_Open_UI.png) | Map open UI sprite |
+| ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Map_Closed_UI.png) |
+| ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Map_Closed.png) |
+| ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Map_purple.png) |
+| ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Map_special.png) |
+| ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Map_BOSS.png) |
 
 ### Pop-Ups
 ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Pop_up1.png)
