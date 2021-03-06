@@ -58,5 +58,7 @@ Once the credits screen is over, we will see another screen where we can enter o
 
 # HUD Analysis
 
+![](https://camo.githubusercontent.com/ba04afd73d5bb736df8939ebcf8519930cba8bc416a3a0ca6ba3e9409874b5a7/68747470733a2f2f692e706f7374696d672e63632f486e4c36315346502f4855442d416e616c797369732e706e67)
+
 The HUD is not very complicated but at the same time it is rare to see how well it is integrated with the background, it really makes a good point because is prettier to see it that way and not just a square with your punctuation inside.
 The punctuation it is right next to the number of lives remaining and above the simplified version of the face of the corresponding character. And it is well integrated because it seems to be there specifically for the viewers of that game to see how much the players can entertain them as the prologue explains.
