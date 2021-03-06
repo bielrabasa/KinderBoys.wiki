@@ -45,6 +45,8 @@ At the end of the level, and after defeating the corresponding boss, the charact
 # Game Over
 
 When the player loses all lives, a message with the availabe credits will appear on the screen with a countdown for the user to decide. If the player decides to continue, 1 credit will be subtracted from the total number of lives as he/she had at the beginning. If the player has no credits availabe, a screen will appear indicating the end of the game.
+![]
+(https://camo.githubusercontent.com/fa959453576860c69f69014f38d20881080a1474a7616be0907d562d698c806a/68747470733a2f2f692e706f7374696d672e63632f4d5a6d334c4266512f47616d652d6f7665722e706e67)
 
 Once all lives and credits have been used up, the record table for that platform will be displayed showing the top 10 players who achieved the 10 best scores on that console.
 
