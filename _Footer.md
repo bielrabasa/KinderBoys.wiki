@@ -30,6 +30,12 @@ Once all lives and credits have been used up, the record table for that platform
 
 #Level / Game Completed
 
+Once you have passed a level, a screen will appear that will tell you how many points you have scored in that level and the power ups you have collected on that floor.
+
+As soon as the player beats all the bosses in the game, an animated screen will appear with a text explaining the protagonist's end in the TV quiz show.
+
+Once the credits screen is over, we will see another screen where we can enter our initials in order to register our score and find out if we are among the highest scoring players on the same console.
+
 # HUD Analysis
 
 The HUD is not very complicated but at the same time it is rare to see how well it is integrated with the background, it really makes a good point because is prettier to see it that way and not just a square with your punctuation inside.
