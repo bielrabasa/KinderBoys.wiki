@@ -16,11 +16,12 @@ The player can collect 5 different types of weapons plus the main weapon. The gr
 
 # Gameplay
 
-Player character: 	
+### Player character: 	
 * Player 1
 * Player 2 (optional)
 
-NPC:
+
+### NPC:
 * Green enemies
 * Purple enemies 
 * Fat enemies
@@ -29,12 +30,14 @@ NPC:
 * Presenter
 * Final boss
 
-Room:			
+
+### Room:			
 * A door for each wall
 * A hole in the wall of the final boss room
 * Land mine
 
-Room Objects:	
+
+### Room Objects:	
 * Money
 * Presents
 * Keys
@@ -42,7 +45,8 @@ Room Objects:
 * Points
 * Boost
 
-Boost:			
+
+### Boost:			
 * Speed boost
 * Force Field
 * Shield
@@ -54,7 +58,7 @@ Boost:
 * Orbitting Orb
 
 
-Mechanics: 
+### Mechanics: 
 
 Each phase of the game has multiple static screens on which the player has to kill all the enemies and collect all the items that they can to clear the room (this enemies appears for each door in the room). When the player cleans the room, they cross the door that takes them to the next room where the player repeats the same mechanic until they arrive at the room of the final boss, where they need to follow a patron to defeat the enemy.
 Player mechanics:
