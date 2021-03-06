@@ -22,3 +22,16 @@
 |[Message explosion and boss explosion](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Message%20explosion%20and%20boss%20explosion.wav)|
 |[Money](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Money.wav)|
 |[Nuclear powerUp and grenades](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Nuclear%20powerUp%20and%20grenades.wav)|
+|[Pistol](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Pistol.wav)|
+|[Red arrows map](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Red%20arrows%20map.wav)|
+|[Rocket launcher shot](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Rocket%20launcher%20shot.wav)|
+|[Shotgun powerUp (blue)](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Shotgun%20powerUp%20(blue).wav)|
+|[Shotgun](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Shotgun.wav)|
+|[Shuriken powerUp](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Shuriken%20powerUp.wav)|
+|[Shurikens wind](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Shurikens%20wind.wav)|
+|[Title animation 2 and first message](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Title%20animation%202%20and%20first%20message.wav)|
+|[Title animation](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Title%20animation.wav)|
+|[grenade launcher shot](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/grenade%20launcher%20shot.wav)|
+|[]()|
+|[]()|
+|[]()|
