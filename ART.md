@@ -18,15 +18,15 @@
 | ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Map_BOSS.png) | Map boss | 
 | ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Pop_up1.png) | Pop up 1 |
 | ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Pop_up_2.png) | Pop up 2 |
-| ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Entity_Anim_Explosion.png) | Entity animation explosion |
-| ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Entity_Anim_Death.png) | Entity animation death |
+| ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Entity_Anim_Explosion.png) | Entity explosion animation|
+| ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Entity_Anim_Death.png) | Entity death animation|
 | ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Entity_Player.png) | Entity player |
 | ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Entity_Green.png) | Entity green |
 | ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Entity_Pink.png) | Entity pink |
 | ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Entity_Red.png) | Entity red |
 | ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Entity_Tank_Turret.png) | Entity tank turret |
 | ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Entity_BOSS.png) | Entity boss |
-| ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Entity_Start.png) | Entity star |
+| ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Entity_Start.png) | Entity start |
 | ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Entity_Objects.png) | Entity objects |
 | ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Entity_Projectiles.png) | Entity projectiles |
 | ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Back_ground_1.png) | Background ground 1 |
