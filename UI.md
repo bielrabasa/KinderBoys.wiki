@@ -24,7 +24,7 @@ Finally, right before the first menu appears, the high scores are shown to incit
 
 # Main menu
 
-The next screen we can see is the main menu. Int this menu we can see that the user has three options to choose from, and depending on the option he chooses he will be able to play in one way or another.The player can choose whether he wants to play alone (One player) or with another player (Two players). The next option that we can choose is the difficulty of the game in "SKILL", which we can choose if it is "Eady", "Normal" or "Hard". 
+The next screen we can see is the main menu. Int this menu we can see that the user has three options to choose from, and depending on the option he chooses he will be able to play in one way or another. The player can choose whether he wants to play alone (One player) or with another player (Two players). The next option that we can choose is the difficulty of the game in "SKILL", which we can choose if it is "Eady", "Normal" or "Hard". 
 
 ![](https://camo.githubusercontent.com/7abb819f610b4367e07b4de8fa323f82cc6cd26f607831293875619081a35dd6/68747470733a2f2f692e706f7374696d672e63632f79786b514d515a592f4d61696e2d6d656e752e706e67)
 
