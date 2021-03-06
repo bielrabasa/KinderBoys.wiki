@@ -10,9 +10,12 @@
 | [Win Game Song](https://www.youtube.com/watch?v=SAPDsshVSIQ&list=PL68F13BAB679E1D04&index=5&ab_channel=SNESMD16-OST) | ![](https://github.com/bielrabasa/KinderBoys/blob/main/Images/b300d0cb88e68910d642f9d0f5cb9ea4.png)|
 | [High Score Entry Song](https://www.youtube.com/watch?v=HNkbtme4rVA&list=PL68F13BAB679E1D04&index=6&ab_channel=SNESMD16-OST) | ![](https://github.com/bielrabasa/KinderBoys/blob/main/Images/8d932daf7b13b44e369377b3aa89fbf6.png) |
 | [Bonus disappearing timing and grey grenade powerUp](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Bonus%20disappearing%20timing%20and%20grey%20grenade%20powerUp.wav) |
-|[]()
-|[]()
-|[]()
-|[]()
-|[]()
-
+|[Boss eye laser](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Boss%20eye%20laser.wav)|
+|[End point count 2](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/End%20point%20count%202.wav)|
+|[End point count](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/End%20point%20count.wav)|
+|[Enemy blood and orange balls explosion](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Enemy%20blood%20and%20orange%20balls%20explosion.wav)|
+|[Eye powerUp](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Eye%20powerUp.wav)|
+|[Fat enemy explosion](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Fat%20enemy%20explosion.wav)|
+|[Message explosion and boss explosion](https://github.com/bielrabasa/KinderBoys/blob/main/Audio/SFX/Message%20explosion%20and%20boss%20explosion.wav)|
+|[]()|
+|[]()|
