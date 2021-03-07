@@ -5,7 +5,6 @@
 ## 2
 
 ## Sprites & Spritesheets
-# **_Las descripciones se tienen que poner bien son solo ejemplos_**
 
 | Sprites | Description |
 | --- | --- |
