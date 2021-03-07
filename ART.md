@@ -12,7 +12,6 @@ These measures are clearly to incept a happy and familiar mood that makes the pl
 
 | Level Art | Description |
 | --- | --- |
-| ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Font.png) | Font |
 | ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Map_Open_UI.png) | Map open UI |
 | ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Map_Closed_UI.png) | Map closed UI | 
 | ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Map_Closed.png) | Map closed |
@@ -22,6 +21,7 @@ These measures are clearly to incept a happy and familiar mood that makes the pl
 
 | Sprites | Description |
 | --- | --- |
+| ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Font.png) | Font |
 | ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Pop_up1.png) | Pop up 1 |
 | ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Pop_up_2.png) | Pop up 2 |
 | ![](https://github.com/bielrabasa/KinderBoys/blob/main/SpritesSSTV/Entity_Anim_Explosion.png) | Entity explosion animation|
