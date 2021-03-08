@@ -15,6 +15,7 @@ In game you're in a dystopia where the main entertainment is a TV show called Sm
 * [Gerard Josep Ramon Catasus](https://github.com/kramtron)
 * [Adrián Martín Murillo](https://github.com/Astrorey776)
 * [Pau Olmos Serrano](https://github.com/PauOlmos)
+![](https://github.com/bielrabasa/KinderBoys/blob/main/Images/WhatsApp%20Image%202021-03-04%20at%2014.42.11.jpeg)
 
 # INDEX
 1. [General Analysis](https://github.com/bielrabasa/KinderBoys/wiki/General-analysis)
